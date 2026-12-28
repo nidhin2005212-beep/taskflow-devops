@@ -39,7 +39,7 @@ def client(app):
 def test_health(client):
     response = client.get("/health")
     assert response.status_code == 200
-    assert response.get_json() == {"status": "ok", "version": "test"}
+    assert response.get_json() == {"status": "ok", "version": "BROKEN"}
 
 
 def test_ready(client):
